@@ -27,6 +27,6 @@ public class exercicio10 {
         int minutos = (int) ((tempoHoras - horas) * 60);
 
         System.out.println("\nTempo estimado: " + horas + " horas e " + minutos + " minutos\n");
-
+        input.close();
     }
 }
